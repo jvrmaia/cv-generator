@@ -1,0 +1,8 @@
+((* if profile.certifications *))
+\section*{((( 'Certificações' if lang == 'pt' else 'Certifications' )))}
+\begin{itemize}
+((* for cert in profile.certifications *))
+\item ((( cert.name | latex_escape )))
+((* endfor *))
+\end{itemize}
+((* endif *))

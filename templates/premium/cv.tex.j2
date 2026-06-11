@@ -1,0 +1,31 @@
+% Premium CV template -- single-column (ATS-safe) with light visual polish:
+% colored section headings, thin rules, refined typography.
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[margin=0.7in]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{xcolor}
+\definecolor{accent}{HTML}{1F4E79}
+\definecolor{muted}{HTML}{555555}
+
+\usepackage{enumitem}
+\setlist[itemize]{leftmargin=1.2em, topsep=2pt, itemsep=1pt, parsep=0pt, label=\textcolor{accent}{\textbullet}}
+
+\usepackage{parskip}
+\usepackage{titlesec}
+\titleformat{\section}{\large\bfseries\color{accent}}{}{0pt}{}[\vspace{-4pt}\textcolor{accent}{\titlerule}]
+\titlespacing*{\section}{0pt}{12pt}{4pt}
+
+\usepackage[hidelinks,pdfborder={0 0 0}]{hyperref}
+\pagestyle{empty}
+
+\begin{document}
+((* include 'sections/header.tex.j2' *))
+((* include 'sections/summary.tex.j2' *))
+((* include 'sections/experience.tex.j2' *))
+((* include 'sections/skills.tex.j2' *))
+((* include 'sections/education.tex.j2' *))
+((* include 'sections/certifications.tex.j2' *))
+((* include 'sections/languages.tex.j2' *))
+\end{document}

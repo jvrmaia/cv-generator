@@ -1,0 +1,126 @@
+# Content for the Individual Contributor (IC) track.
+# Summary frames Staff-level technical leadership, architecture, cloud
+# modernization, reliability, and mentorship without centering people management.
+
+title:
+  pt: "Staff Software Engineer | Arquitetura Técnica | Sistemas Cloud-Native | Fintech & Dados"
+  en: "Staff Software Engineer | Technical Architecture | Cloud-Native Systems | Fintech & Data"
+
+summary:
+  pt: |
+    Staff-level Individual Contributor com 12+ anos projetando e evoluindo sistemas de missão crítica em fintech, pagamentos e e-commerce. Especialista em arquitetura de software, plataformas de autorização, modernização cloud-native e engenharia de dados, com experiência em ambientes PCI DSS e sistemas de alto volume. Atuo conectando decisões arquiteturais a impacto de negócio: destravo gargalos de legado, estabeleço padrões técnicos, elevo confiabilidade operacional e mentoro engenheiros por meio de design reviews e execução hands-on.
+  en: |
+    Staff-level Individual Contributor with 12+ years designing and evolving mission-critical systems across fintech, payments, and e-commerce. Specialized in software architecture, authorization platforms, cloud-native modernization, and data engineering, with experience in PCI DSS environments and high-volume systems. I connect architectural decisions to business impact by unblocking legacy bottlenecks, setting technical standards, improving operational reliability, and mentoring engineers through design reviews and hands-on delivery.
+
+skills_emphasis:
+  pt:
+    - "Staff-level Technical Leadership: arquitetura, design reviews e mentoria"
+    - "Sistemas Distribuídos, Pagamentos e Plataformas de Autorização"
+    - "Cloud-Native & Infrastructure as Code: AWS, GCP, Kubernetes, Docker, Terraform, Ansible"
+    - "Engenharia de Dados e Streaming: BigQuery, Redshift, Airflow, DBT, Kafka, Spark"
+    - "Confiabilidade, Observabilidade, On-call e Resposta a Incidentes"
+    - "Linguagens: Go, Java, Python, Ruby, Lua, SQL, JavaScript"
+  en:
+    - "Staff-level Technical Leadership: architecture, design reviews, and mentorship"
+    - "Distributed Systems, Payments, and Authorization Platforms"
+    - "Cloud-Native & Infrastructure as Code: AWS, GCP, Kubernetes, Docker, Terraform, Ansible"
+    - "Data Engineering and Streaming: BigQuery, Redshift, Airflow, DBT, Kafka, Spark"
+    - "Reliability, Observability, On-call, and Incident Response"
+    - "Languages: Go, Java, Python, Ruby, Lua, SQL, JavaScript"
+
+experience_bullets:
+  dock-lead-2023:
+    pt:
+      - "Sou referência técnica na plataforma de Authorization & Clearing para transações private label, crédito e débito, atuando na evolução arquitetural e confiabilidade do core transacional."
+      - "Estabeleço padrões técnicos com times de Engenharia e QA para melhorar operabilidade, qualidade de entrega e resposta a incidentes."
+      - "Trabalho próximo ao Technical Product Owner para transformar necessidades de negócio em backlog técnico executável, preservando segurança, performance e evolução sustentável."
+    en:
+      - "Serve as a technical reference for the Authorization & Clearing platform for private label, credit, and debit transactions, driving architectural evolution and core transaction reliability."
+      - "Set technical standards with Engineering and QA teams to improve operability, delivery quality, and incident response."
+      - "Partner with the Technical Product Owner to translate business needs into an executable technical backlog while preserving security, performance, and sustainable evolution."
+
+  quanto-headofdata-2021:
+    pt:
+      - "Arquitetei a fundação técnica da área de Dados, estruturando capacidades de Governance, Platform e Insights para suportar crescimento da organização."
+      - "Defini roadmap técnico para reduzir débito legado, melhorar escalabilidade e aumentar a velocidade de entrega em pipelines críticos."
+      - "Conduzi decisões de arquitetura em GCP, Airflow, DBT, Kafka e integrações de dados, equilibrando confiabilidade, governança e autonomia dos times."
+    en:
+      - "Architected the technical foundation for the Data area, structuring Governance, Platform, and Insights capabilities to support company growth."
+      - "Defined a technical roadmap to reduce legacy debt, improve scalability, and increase delivery speed across critical pipelines."
+      - "Led architecture decisions across GCP, Airflow, DBT, Kafka, and data integrations, balancing reliability, governance, and team autonomy."
+
+  pagarme-techmgr-2021:
+    pt:
+      - "Governei a evolução técnica de infraestrutura crítica PCI DSS e API Gateway de alto volume transacional."
+      - "Aprimorei padrões de segurança, monitoramento e reporte para aumentar previsibilidade operacional em plataforma financeira."
+      - "Alinhei decisões de infraestrutura a valor de negócio, otimizando custo sem comprometer resiliência e conformidade."
+    en:
+      - "Governed the technical evolution of PCI DSS-critical infrastructure and a high-volume transactional API Gateway."
+      - "Improved security, monitoring, and reporting standards to increase operational predictability across the financial platform."
+      - "Aligned infrastructure decisions with business value, optimizing cost without compromising resilience or compliance."
+
+  pagarme-swe-2019:
+    pt:
+      - "Desenvolvi serviços em Go e evoluí o API Gateway com OpenResty/Lua em ambiente PCI DSS de alto volume."
+      - "Operei stack HashiCorp com Nomad, Consul e Vault sobre AWS, aplicando Infrastructure as Code para deploys reproduzíveis."
+      - "Atuei em resposta a incidentes e melhorias de confiabilidade em conjunto com DevOps."
+    en:
+      - "Built Go services and evolved the OpenResty/Lua API Gateway in a high-volume PCI DSS environment."
+      - "Operated the HashiCorp stack with Nomad, Consul, and Vault on AWS, applying Infrastructure as Code for reproducible deploys."
+      - "Contributed to incident response and reliability improvements together with DevOps."
+
+  pag-solutions-2019:
+    pt:
+      - "Direcionei a migração de infraestrutura de Oracle Cloud para AWS."
+      - "Implementei estratégia de conteinerização com AWS ECS e estabeleci boas práticas de DevOps."
+      - "Desenhei arquiteturas cloud seguras e escaláveis."
+    en:
+      - "Directed the infrastructure migration from Oracle Cloud to AWS."
+      - "Implemented a containerization strategy with AWS ECS and established DevOps best practices."
+      - "Designed secure and scalable cloud architectures."
+
+  pag-data-2018:
+    pt:
+      - "Migrei a arquitetura legada de BI para AWS Redshift, modernizando pipelines de dados."
+      - "Habilitei analytics avançado por meio da integração de fontes de dados de terceiros."
+      - "Implementei Metabase, ampliando a acessibilidade das análises."
+    en:
+      - "Migrated the legacy BI architecture to AWS Redshift, modernizing data pipelines."
+      - "Enabled advanced analytics through integration of third-party data sources."
+      - "Implemented Metabase, enhancing accessibility of analytics."
+
+  wine-swe-2018:
+    pt:
+      - "Desenvolvi web crawlers e ferramentas analíticas para otimizar extração de dados e geração de insights de negócio."
+      - "Implantei arquitetura de microsserviços usando tecnologias serverless da AWS."
+    en:
+      - "Developed web crawlers and analytical tools to streamline data extraction and business insights."
+      - "Deployed a microservices architecture leveraging AWS serverless technologies."
+
+  b2w-swe-2016:
+    pt:
+      - "Desenvolvi microsserviços e WebApps escaláveis usando Go, Java, Node.js e React."
+      - "Processei pipelines de dados de grande escala usando Apache Spark no AWS EMR."
+      - "Implementei monitoração em tempo real com dashboards Kibana e New Relic."
+    en:
+      - "Developed scalable microservices and WebApps using Go, Java, Node.js, and React."
+      - "Processed large-scale data pipelines using Apache Spark on AWS EMR."
+      - "Implemented real-time monitoring with Kibana dashboards and New Relic."
+
+  intelie-swe-2013:
+    pt:
+      - "Construí aplicações Ruby on Rails, administrei sistemas Linux e desenvolvi automações com Puppet e Ansible."
+      - "Provisionei infraestrutura de testes usando Docker e Selenium Grid."
+      - "Desenvolvi extratores de dados e ferramentas analíticas usando Python e Go."
+    en:
+      - "Built Ruby on Rails applications, administered Linux systems, and developed automation tools with Puppet and Ansible."
+      - "Provisioned testing infrastructure using Docker and Selenium Grid."
+      - "Developed data extractors and analytics tools using Python and Go."
+
+  giran-swe-2012:
+    pt:
+      - "Desenvolvi aplicações web Ruby on Rails robustas e otimizei bancos MySQL."
+      - "Automatizei gerenciamento de servidores com scripts em ambientes Linux."
+    en:
+      - "Developed robust Ruby on Rails web applications and optimized MySQL databases."
+      - "Automated server management with scripting on Linux environments."

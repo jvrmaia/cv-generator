@@ -1,0 +1,8 @@
+((* if profile.languages *))
+\section*{((( 'Idiomas' if lang == 'pt' else 'Languages' )))}
+\begin{itemize}
+((* for lng in profile.languages *))
+\item \textbf{((( lng.name | latex_escape )))} -- ((( lng.level | latex_escape )))
+((* endfor *))
+\end{itemize}
+((* endif *))

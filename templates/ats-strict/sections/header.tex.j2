@@ -1,0 +1,12 @@
+\begin{center}
+{\Huge\bfseries ((( profile.name | latex_escape )))}\\[4pt]
+{\normalsize ((( profile.title | latex_escape )))}\\[6pt]
+{\small
+((( profile.location | latex_escape ))) \quad
+\href{mailto:((( profile.contact.email )))}{((( profile.contact.email )))}((* if profile.contact.phone *)) \quad ((( profile.contact.phone | latex_escape )))((* endif *))\\[2pt]
+\href{((( profile.contact.linkedin )))}{((( profile.contact.linkedin )))} \quad
+\href{((( profile.contact.website )))}{((( profile.contact.website )))}\\[2pt]
+((( profile.contact.citizenship | latex_escape )))
+}
+\end{center}
+\vspace{2pt}

@@ -1,0 +1,126 @@
+# Content for the Manager track.
+# Summary frames Senior Manager scope: team-of-teams leadership, strategic
+# planning, execution governance, people development, and business alignment.
+
+title:
+  pt: "Senior Engineering Manager | Software, QA & Dados | Fintech & Plataformas Cloud"
+  en: "Senior Engineering Manager | Software, QA & Data | Fintech & Cloud Platforms"
+
+summary:
+  pt: |
+    Senior Engineering Manager com 12+ anos em tecnologia e 6+ anos liderando times de engenharia de software, qualidade e dados em fintechs e e-commerces de alto crescimento. Escalei organização de dados de 2 para 12 pessoas, estruturei funções de Governance, Platform e Insights e liderei plataformas críticas de pagamentos em ambientes PCI DSS. Forte atuação em planejamento estratégico, OKRs, gestão de stakeholders, desenvolvimento de carreira, confiabilidade operacional e alinhamento entre arquitetura, risco e valor de negócio.
+  en: |
+    Senior Engineering Manager with 12+ years in technology and 6+ years leading software engineering, quality, and data teams in high-growth fintech and e-commerce companies. Scaled a Data organization from 2 to 12 people, structured Governance, Platform, and Insights functions, and led critical payment platforms in PCI DSS environments. Strong track record in strategic planning, OKRs, stakeholder management, career development, operational reliability, and aligning architecture, risk, and business value.
+
+skills_emphasis:
+  pt:
+    - "Senior Engineering Management: times de Software, QA, Plataforma e Dados"
+    - "Escala Organizacional: estruturação de áreas, rituais, governança e ownership"
+    - "Planejamento Estratégico, OKRs, Roadmaps e Gestão de Stakeholders"
+    - "People Management: mentoria, planos de carreira, retenção e performance"
+    - "Confiabilidade Operacional: on-call, resposta a incidentes, DORA Metrics e ITSM"
+    - "Fintech, Pagamentos, API Gateway, Cloud e Compliance PCI DSS"
+  en:
+    - "Senior Engineering Management: Software, QA, Platform, and Data teams"
+    - "Organizational Scaling: area design, rituals, governance, and ownership"
+    - "Strategic Planning, OKRs, Roadmaps, and Stakeholder Management"
+    - "People Management: mentorship, career plans, retention, and performance"
+    - "Operational Reliability: on-call, incident response, DORA Metrics, and ITSM"
+    - "Fintech, Payments, API Gateway, Cloud, and PCI DSS Compliance"
+
+experience_bullets:
+  dock-lead-2023:
+    pt:
+      - "Lidero times de Engenharia de Software e Qualidade responsáveis pela plataforma de Authorization & Clearing para transações private label, crédito e débito."
+      - "Conduzo priorização de backlog junto ao Technical Product Owner, equilibrando roadmap de produto, risco operacional, confiabilidade e evolução técnica."
+      - "Estruturei rotinas de on-call e resposta a incidentes para elevar previsibilidade operacional e performance da plataforma."
+    en:
+      - "Lead Software and Quality Engineering teams responsible for the Authorization & Clearing platform for private label, credit, and debit card transactions."
+      - "Drive backlog prioritization with the Technical Product Owner, balancing product roadmap, operational risk, reliability, and technical evolution."
+      - "Structured on-call and incident response routines to increase operational predictability and platform performance."
+
+  quanto-headofdata-2021:
+    pt:
+      - "Escalei a organização de Dados de 2 para 12 pessoas, estruturando pilares de Data Governance, Platform e Insights."
+      - "Implantei OKRs táticos e planos individuais de desenvolvimento, conectando objetivos executivos a entregas técnicas e crescimento de pessoas."
+      - "Conduzi roadmap de arquitetura para tratar escalabilidade e débito técnico, aumentando previsibilidade e autonomia da área."
+    en:
+      - "Scaled the Data organization from 2 to 12 people, structuring Data Governance, Platform, and Insights pillars."
+      - "Implemented tactical OKRs and individual development plans, connecting executive objectives to technical delivery and people growth."
+      - "Led an architecture roadmap addressing scalability and technical debt, increasing predictability and team autonomy."
+
+  pagarme-techmgr-2021:
+    pt:
+      - "Gerenciei o time de PCI DSS e API Gateway, sustentando padrões de segurança, resiliência e governança em plataforma financeira crítica."
+      - "Liderei otimização de custos de infraestrutura e desenvolvimento de carreira do time, conectando decisões técnicas a impacto de negócio."
+      - "Implementei frameworks de monitoramento, reporte e alinhamento executivo para aumentar transparência e previsibilidade da operação."
+    en:
+      - "Managed the PCI DSS and API Gateway team, sustaining security, resilience, and governance standards across a critical financial platform."
+      - "Led infrastructure cost optimization and team career development, connecting technical decisions to business impact."
+      - "Implemented monitoring, reporting, and executive alignment frameworks to increase operational transparency and predictability."
+
+  pagarme-swe-2019:
+    pt:
+      - "Mantive ambiente PCI DSS-compliant aplicando boas práticas de engenharia, DevOps e segurança operacional."
+      - "Colaborei com DevOps em resposta a incidentes e melhorias de confiabilidade, contribuindo para maior estabilidade da plataforma."
+      - "Aprofundei conhecimento técnico da infraestrutura que posteriormente apoiei como liderança de plataforma."
+    en:
+      - "Maintained a PCI DSS-compliant environment by applying software engineering, DevOps, and operational security practices."
+      - "Partnered with DevOps on incident response and reliability improvements, contributing to stronger platform stability."
+      - "Built deep technical context in the infrastructure I later supported as a platform leader."
+
+  pag-solutions-2019:
+    pt:
+      - "Direcionei a migração de infraestrutura de Oracle Cloud para AWS."
+      - "Implementei estratégia de conteinerização usando AWS ECS e estabeleci boas práticas de DevOps."
+      - "Desenhei arquiteturas cloud seguras e escaláveis."
+    en:
+      - "Directed migration of infrastructure from Oracle Cloud to AWS."
+      - "Implemented a containerization strategy using AWS ECS and established DevOps best practices."
+      - "Designed secure and scalable cloud architectures."
+
+  pag-data-2018:
+    pt:
+      - "Migrei a arquitetura legada de BI para AWS Redshift, modernizando pipelines de dados."
+      - "Habilitei analytics avançado por meio da integração de fontes de dados de terceiros."
+      - "Implementei Metabase, ampliando a acessibilidade das análises."
+    en:
+      - "Migrated legacy BI architecture to AWS Redshift, modernizing data pipelines."
+      - "Enabled advanced analytics through integration of third-party data sources."
+      - "Implemented Metabase, enhancing accessibility of analytics."
+
+  wine-swe-2018:
+    pt:
+      - "Desenvolvi web crawlers e ferramentas analíticas para otimizar extração de dados e geração de insights de negócio."
+      - "Implantei arquitetura de microsserviços usando tecnologias serverless da AWS."
+    en:
+      - "Developed web crawlers and analytical tools, streamlining data extraction and business insights."
+      - "Deployed microservices architecture leveraging AWS serverless technologies."
+
+  b2w-swe-2016:
+    pt:
+      - "Desenvolvi microsserviços e WebApps escaláveis usando Go, Java, Node.js e React."
+      - "Processei pipelines de dados de grande escala usando Apache Spark no AWS EMR."
+      - "Implementei monitoração em tempo real com dashboards Kibana e New Relic."
+    en:
+      - "Developed scalable microservices and WebApps using Go, Java, Node.js, and React."
+      - "Processed large-scale data pipelines using Apache Spark on AWS EMR."
+      - "Implemented real-time monitoring with Kibana dashboards and New Relic."
+
+  intelie-swe-2013:
+    pt:
+      - "Construí aplicações Ruby on Rails, administrei sistemas Linux e desenvolvi automações com Puppet e Ansible."
+      - "Provisionei infraestrutura de testes usando Docker e Selenium Grid."
+      - "Desenvolvi extratores de dados e ferramentas analíticas usando Python e Go."
+    en:
+      - "Built Ruby on Rails applications, system administration on Linux, and developed automation tools using Puppet and Ansible."
+      - "Provisioned testing infrastructure using Docker and Selenium Grid."
+      - "Developed data extractors and analytics tools using Python and Go."
+
+  giran-swe-2012:
+    pt:
+      - "Desenvolvi aplicações web Ruby on Rails robustas e otimizei bancos MySQL."
+      - "Automatizei gerenciamento de servidores com scripts em ambientes Linux."
+    en:
+      - "Developed robust Ruby on Rails web applications and optimized MySQL databases."
+      - "Automated server management with scripting on Linux environments."

@@ -1,0 +1,16 @@
+build/
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.pyc
+__pycache__/
+.venv/
+.python-version
+*.egg-info/
+dist/
+.DS_Store
+.claude

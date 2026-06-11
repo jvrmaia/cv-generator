@@ -1,0 +1,259 @@
+# Profile — invariant content (no track or copy variation here).
+# Strings that need translation use { pt: "...", en: "..." } dicts.
+# Dates: "YYYY" or "YYYY-MM". `end: null` means "present" / "atual".
+
+name: "João Víctor Rocon Maia"
+
+title:
+  pt: "Líder de Tecnologia Sênior | Engenharia de Software & Dados | Arquitetura Cloud"
+  en: "Senior Technology Leader | Software Engineering & Data | Cloud Architecture"
+
+location:
+  pt: "Vitória, ES, Brasil"
+  en: "Vitória, Espírito Santo, Brazil"
+
+contact:
+  email: ""
+  phone: ""
+  linkedin: "https://www.linkedin.com/in/jvrmaia"
+  website: "https://www.joaovrmaia.com"
+  citizenship:
+    pt: "Dupla Cidadania"
+    en: "Dual citizenship"
+
+# Experience — chronological reverse order. Each role has a stable `id`
+# that the content.{track}.yaml files use to attach bullets.
+experience:
+  - company: "Dock"
+    location:
+      pt: "Vitória, ES, Brasil"
+      en: "Vitória, Brazil"
+    roles:
+      - id: "dock-lead-2023"
+        title:
+          pt: "Engenheiro de Software Líder (Lead Software Engineer)"
+          en: "Lead Software Engineer"
+        start: "2023-06"
+        end: null
+        tech_stack:
+          - "Go"
+          - "VB"
+          - "Java"
+          - "Spring"
+          - "SQL Server"
+          - "T-SQL"
+          - "RabbitMQ"
+          - "Redis"
+          - "Kubernetes"
+          - "Kafka"
+          - "Azure"
+          - "AWS"
+
+  - company: "Quanto"
+    location:
+      pt: "Vitória, ES, Brasil"
+      en: "Vitória, Brazil"
+    roles:
+      - id: "quanto-headofdata-2021"
+        title:
+          pt: "Head of Data"
+          en: "Head of Data"
+        start: "2021-09"
+        end: "2023-04"
+        tech_stack:
+          - "Google Cloud Platform"
+          - "BigQuery"
+          - "GKE"
+          - "Vertex AI"
+          - "Airflow"
+          - "DBT"
+          - "Soda Cloud"
+          - "Kafka"
+          - "Debezium"
+          - "Airbyte"
+          - "Fivetran"
+
+  - company: "Pagar.me"
+    location:
+      pt: "Remoto"
+      en: "Remote"
+    roles:
+      - id: "pagarme-techmgr-2021"
+        title:
+          pt: "Gerente de Engenharia (Tech Manager) | Plataforma"
+          en: "Tech Manager | Platform"
+        start: "2021-02"
+        end: "2021-07"
+        tech_stack:
+          - "Go"
+          - "OpenResty"
+          - "Lua"
+          - "AWS"
+          - "Docker"
+          - "Terraform"
+          - "Nomad"
+          - "Consul"
+          - "Vault"
+          - "Cassandra"
+          - "Redis"
+          - "PCI DSS"
+      - id: "pagarme-swe-2019"
+        title:
+          pt: "Engenheiro de Software (Software Engineer)"
+          en: "Software Engineer"
+        start: "2019-11"
+        end: "2021-02"
+        tech_stack:
+          - "AWS"
+          - "Docker"
+          - "Terraform"
+          - "Go"
+          - "OpenResty"
+          - "Lua"
+          - "Nomad"
+          - "Consul"
+          - "Vault"
+          - "Cassandra"
+          - "Redis"
+
+  - company: "meupag! (willbank)"
+    location:
+      pt: "Vitória, ES, Brasil"
+      en: "Vitória, Brazil"
+    roles:
+      - id: "pag-solutions-2019"
+        title:
+          pt: "Arquiteto de Soluções"
+          en: "Solutions Architect"
+        start: "2019-06"
+        end: "2019-10"
+        tech_stack:
+          - "AWS"
+          - "Oracle Cloud"
+          - "Docker"
+          - "ECS"
+          - "Terraform"
+          - "Ansible"
+          - "Python"
+      - id: "pag-data-2018"
+        title:
+          pt: "Engenheiro de Dados"
+          en: "Data Engineer"
+        start: "2018-07"
+        end: "2019-06"
+        tech_stack:
+          - "AWS Redshift"
+          - "AWS Lambda"
+          - "EC2"
+          - "RDS"
+          - "DocumentDB"
+          - "Pentaho"
+          - "Python"
+          - "Metabase"
+
+  - company: "Wine.com.br"
+    location:
+      pt: "Vitória, ES, Brasil"
+      en: "Vitória, Brazil"
+    roles:
+      - id: "wine-swe-2018"
+        title:
+          pt: "Engenheiro de Software"
+          en: "Software Engineer"
+        start: "2018-02"
+        end: "2018-07"
+        tech_stack:
+          - "Python"
+          - "AWS Lambda"
+          - "API Gateway"
+          - "DynamoDB"
+          - "Docker"
+
+  - company: "B2W Digital (Americanas)"
+    location:
+      pt: "Rio de Janeiro, RJ, Brasil"
+      en: "Rio de Janeiro, Brazil"
+    roles:
+      - id: "b2w-swe-2016"
+        title:
+          pt: "Engenheiro de Software"
+          en: "Software Engineer"
+        start: "2016-08"
+        end: "2018-01"
+        tech_stack:
+          - "Go"
+          - "Java"
+          - "Node.js"
+          - "React"
+          - "AWS EMR"
+          - "Spark"
+          - "MongoDB"
+          - "Cassandra"
+          - "Mesos"
+          - "Marathon"
+          - "Docker"
+          - "Bamboo CI"
+          - "New Relic"
+
+  - company: "Intelie (Viasat)"
+    location:
+      pt: "São Paulo, SP, Brasil"
+      en: "São Paulo, Brazil"
+    roles:
+      - id: "intelie-swe-2013"
+        title:
+          pt: "Engenheiro de Software"
+          en: "Software Engineer"
+        start: "2013-05"
+        end: "2016-08"
+        tech_stack:
+          - "Ruby on Rails"
+          - "Python"
+          - "Go"
+          - "Java"
+          - "MongoDB"
+          - "Docker"
+          - "Puppet"
+          - "Ansible"
+
+  - company: "Giran (Wine.com.br)"
+    location:
+      pt: "Vitória, ES, Brasil"
+      en: "Vitória, Brazil"
+    roles:
+      - id: "giran-swe-2012"
+        title:
+          pt: "Engenheiro de Software"
+          en: "Software Engineer"
+        start: "2012-04"
+        end: "2013-01"
+        tech_stack:
+          - "Ruby on Rails"
+          - "MySQL"
+          - "NGINX"
+
+education:
+  - institution:
+      pt: "Universidade Federal do Espírito Santo"
+      en: "Federal University of Espírito Santo"
+    degree:
+      pt: "Bacharelado em Engenharia de Computação"
+      en: "BSc in Computer Engineering"
+    start: "2005-04"
+    end: "2012-01"
+
+certifications: []
+
+languages:
+  - name:
+      pt: "Português"
+      en: "Portuguese"
+    level:
+      pt: "Nativo"
+      en: "Native"
+  - name:
+      pt: "Inglês"
+      en: "English"
+    level:
+      pt: "Proficiência profissional"
+      en: "Professional proficiency"

@@ -1,0 +1,24 @@
+% ATS-strict CV template -- single column, plain headings, no icons or tables.
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[margin=0.7in]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{enumitem}
+\setlist[itemize]{leftmargin=1.2em, topsep=2pt, itemsep=1pt, parsep=0pt}
+\usepackage{parskip}
+\usepackage{titlesec}
+\titleformat{\section}{\large\bfseries}{}{0pt}{}
+\titlespacing*{\section}{0pt}{10pt}{2pt}
+\usepackage[hidelinks,pdfborder={0 0 0}]{hyperref}
+\pagestyle{empty}
+
+\begin{document}
+((* include 'sections/header.tex.j2' *))
+((* include 'sections/summary.tex.j2' *))
+((* include 'sections/experience.tex.j2' *))
+((* include 'sections/skills.tex.j2' *))
+((* include 'sections/education.tex.j2' *))
+((* include 'sections/certifications.tex.j2' *))
+((* include 'sections/languages.tex.j2' *))
+\end{document}

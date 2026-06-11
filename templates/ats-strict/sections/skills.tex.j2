@@ -1,0 +1,6 @@
+\section*{((( 'Competências' if lang == 'pt' else 'Skills' )))}
+\begin{itemize}
+((* for skill in skills *))
+\item ((( skill | latex_escape )))
+((* endfor *))
+\end{itemize}

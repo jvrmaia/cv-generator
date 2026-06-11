@@ -1,0 +1,19 @@
+\section*{((( 'Experiência Profissional' if lang == 'pt' else 'Professional Experience' )))}
+((* for company in profile.experience *))
+\noindent\textbf{((( company.company | latex_escape )))} \hfill ((( company.location | latex_escape )))\par
+((* for role in company.roles *))
+\textit{((( role.title | latex_escape )))} \hfill ((( role.start | fmt_date(lang) ))) -- ((( role.end | fmt_date(lang) )))\par
+((* set bullets = experience_bullets.get(role.id, []) *))
+((* if bullets *))
+\begin{itemize}
+((* for b in bullets *))
+\item ((( b | latex_escape )))
+((* endfor *))
+\end{itemize}
+((* endif *))
+((* if role.tech_stack *))
+\textbf{((( 'Stack' if lang == 'pt' else 'Tech Stack' ))):} ((( role.tech_stack | join_csv | latex_escape )))\par
+((* endif *))
+\vspace{4pt}
+((* endfor *))
+((* endfor *))

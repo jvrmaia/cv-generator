@@ -1,0 +1,6 @@
+\section*{((( 'Formação Acadêmica' if lang == 'pt' else 'Education' )))}
+((* for edu in profile.education *))
+\noindent\textbf{((( edu.institution | latex_escape )))} \hfill \textcolor{muted}{((( edu.start | fmt_date(lang) ))) -- ((( edu.end | fmt_date(lang) )))}\par
+((( edu.degree | latex_escape )))\par
+\vspace{4pt}
+((* endfor *))
